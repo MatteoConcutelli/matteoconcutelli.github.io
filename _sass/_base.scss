@@ -539,9 +539,81 @@ footer.sticky-bottom {
 
 // Repositories
 
-@media (min-width: 768px) {
-  .repo {
-    max-width: 50%;
+.repositories-profile {
+  color: var(--global-text-color-light);
+  margin-bottom: 1.5rem;
+
+  a {
+    color: var(--global-text-color);
+    text-decoration: underline;
+
+    &:hover {
+      color: var(--global-theme-color);
+    }
+  }
+}
+
+.repositories {
+  .card {
+    background-color: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    color: var(--global-text-color);
+  }
+
+  .card-title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+
+    a {
+      color: var(--global-text-color);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--global-theme-color);
+      }
+    }
+  }
+
+  .card-context {
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+  }
+
+  .card-tags {
+    margin-top: 0.75rem;
+
+    .repo-tag {
+      background-color: var(--global-code-bg-color);
+      border-radius: 0.125rem;
+      color: var(--global-theme-color);
+      display: inline-block;
+      font-size: 0.75rem;
+      line-height: 1;
+      margin: 0 0.25rem 0.25rem 0;
+      padding: 0.35em 0.6em;
+      white-space: nowrap;
+    }
+  }
+
+  .card-footer {
+    background-color: transparent;
+    border-top: 1px solid var(--global-divider-color);
+    font-size: 0.85rem;
+
+    a {
+      color: var(--global-text-color-light);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--global-theme-color);
+      }
+    }
   }
 }
 

@@ -1,15 +1,93 @@
+# GitHub profile(s) linked from the repositories page.
 github_users:
   - MatteoConcutelli
-  
-repo_description_lines_max: 2
 
+# Repositories shown on the repositories page, in display order.
+# Each entry is rendered as a static card by _pages/repositories.md
+# (no external services involved).
+#   name:        owner/repo on GitHub
+#   title:       display name
+#   context:     course / origin (optional)
+#   description: short summary (plain text or inline HTML)
+#   tags:        technologies and topics (optional)
 github_repos:
-  - MatteoConcutelli/CQMSan
-  - MatteoConcutelli/Malware-Analysis-Exam
-  - MatteoConcutelli/Ethical-Hacking-Assignment
-  - MatteoConcutelli/Machine-Learning-Assignments
-  - MatteoConcutelli/Practical-Network-Defense
-  - MatteoConcutelli/Network-Infrastructures
-  - MatteoConcutelli/MST-Julia
-  - MatteoConcutelli/Lost-in-Assets
-  
+  - name: MatteoConcutelli/CQMSan
+    title: CQMSan
+    context: Research project · LLVM 19
+    description: >-
+      A compiler-level, opportunistic detector of uses of uninitialised memory for
+      coverage-guided fuzzing. An LLVM pass checks a byte-granular shadow at every
+      load and reports candidate violations to a patched AFL++, which confirms them
+      with Valgrind Memcheck so that no false alarm reaches the user. It brings the
+      two-tier design of QMSan from the binary level into the compiler.
+    tags: [C++, LLVM, AFL++, Fuzzing, Sanitizers]
+
+  - name: MatteoConcutelli/Malware-Analysis-Exam
+    title: Malware Analysis Exam
+    context: Malware Analysis · Sapienza
+    description: >-
+      Static and dynamic analysis of a Windows malware sample, carried out for the
+      course exam. The report walks through the methodology, the observed behaviour
+      and the recommended countermeasures. The specimen is included for study in
+      isolated environments only.
+    tags: [Malware analysis, Reverse engineering, IDA Pro, Ghidra, Sandboxing]
+
+  - name: MatteoConcutelli/Ethical-Hacking-Assignment
+    title: Ethical Hacking Assignment
+    context: Ethical Hacking · Sapienza
+    description: >-
+      Two-phase group assignment. First we built an intentionally vulnerable Ubuntu
+      Server 20.04 VM that allows remote access and privilege escalation to root;
+      then we pentested another team's VM, exploiting it all the way to root.
+      Includes both the VM design report and the penetration testing report.
+    tags: [Penetration testing, Privilege escalation, Linux, VirtualBox]
+
+  - name: MatteoConcutelli/Machine-Learning-Assignments
+    title: Machine Learning Assignments
+    context: Machine Learning · Sapienza
+    description: >-
+      Two Jupyter-notebook projects. Robot Kinematics: forward and inverse kinematics
+      for 2, 3 and 5 DOF robots with RBF kernel regression, gradient boosting and a
+      deep neural network. Autonomous Car Racing: a CNN, and a dual-CNN variant, that
+      maps 96×96 frames to steering, gas and brake actions, with data augmentation
+      and hyperparameter search.
+    tags: [Python, TensorFlow, PyTorch, CNN, Robotics]
+
+  - name: MatteoConcutelli/Practical-Network-Defense
+    title: Practical Network Defense
+    context: Practical Network Defense · Sapienza
+    description: >-
+      Team project securing the fictional ACME enterprise network with OPNsense.
+      Assignment 1 designs least-privilege firewall rules across DMZ, client and
+      server segments, with NAT and port forwarding. Assignment 2 adds a certificate
+      authority, an OpenVPN road-warrior setup with role-based access policies and an
+      IPsec tunnel between firewalls.
+    tags: [OPNsense, Firewall, OpenVPN, IPsec, Network security]
+
+  - name: MatteoConcutelli/Network-Infrastructures
+    title: Network Infrastructures
+    context: Network Infrastructures · Sapienza
+    description: >-
+      A complete network built from scratch in a Kathará lab: OSPF dynamic routing,
+      source NAT and firewall policies, SSH servers with public-key authentication, a
+      self-managed certificate authority, an OpenVPN server with multiple clients,
+      port forwarding and traffic capture for analysis.
+    tags: [Kathará, OSPF, NAT, OpenVPN, Wireshark, Linux]
+
+  - name: MatteoConcutelli/Lost-in-Assets
+    title: Lost in Assets
+    context: Databases · Tor Vergata
+    description: >-
+      Design and implementation of an educational finance database covering
+      companies, stocks, bonds, commodities, indices and currencies, from conceptual
+      modelling to a graphical query interface, with a comparison between SQL and
+      NoSQL implementations.
+    tags: [SQL, NoSQL, Database design]
+
+  - name: MatteoConcutelli/MST-Julia
+    title: MST in Julia
+    context: Bachelor's · Tor Vergata
+    description: >-
+      A Pluto notebook on the minimum spanning tree problem: Kruskal's and Prim's
+      algorithms explained and implemented in Julia, then applied to k-clustering.
+    tags: [Julia, Pluto, Algorithms, Graphs]
