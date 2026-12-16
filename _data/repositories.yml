@@ -10,10 +10,15 @@ github_users:
 #   context:     course / origin (optional)
 #   description: short summary (plain text or inline HTML)
 #   tags:        technologies and topics (optional)
+#   links:       extra links shown in the card footer (optional): label, url, icon
 github_repos:
   - name: MatteoConcutelli/CQMSan
     title: CQMSan
-    context: Research project · LLVM 19
+    context: Master's thesis · Sapienza · LLVM 19
+    links:
+      - label: Thesis
+        url: /blog/2026/cqmsan-thesis/
+        icon: fa-solid fa-graduation-cap
     description: >-
       A compiler-level, opportunistic detector of uses of uninitialised memory for
       coverage-guided fuzzing. An LLVM pass checks a byte-granular shadow at every

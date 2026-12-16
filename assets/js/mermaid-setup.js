@@ -16,7 +16,15 @@ document.addEventListener("readystatechange", () => {
       backup.after(mermaid);
     });
 
-    mermaid.initialize({ theme: mermaidTheme });
+    /* Render only once web fonts are loaded, otherwise text is measured with a
+       fallback font and the diagram's bounding box ends up too small (clipped). */
+    mermaid.initialize({ startOnLoad: false, theme: mermaidTheme, themeVariables: { fontFamily: "Roboto, sans-serif" } });
+    const render = () => mermaid.run({ querySelector: "pre.mermaid" });
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(render);
+    } else {
+      render();
+    }
 
     /* Zoomable mermaid diagrams */
     if (typeof d3 !== "undefined") {

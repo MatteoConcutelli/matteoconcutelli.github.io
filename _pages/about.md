@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Cybersecurity student.
+subtitle: Security Engineer at <a href="https://t-defence.it/" target="_blank">Defence Tech</a> · VAPT and fuzzing · Rome
 
 profile:
   align: right
@@ -19,16 +19,14 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: false
+  enabled: true
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
   
 ---
 
-I’m a <b>Computer Science graduate</b> with a passion for technology and cybersecurity. 
+I'm a <b>Security Engineer</b> at <a href="https://t-defence.it/" target="_blank">Defence Tech</a> in Rome, where I do vulnerability assessment and penetration testing (VAPT) on web applications, infrastructures and Active Directory environments, and use fuzzing to find the bugs that scanners miss.
 
-I earned my Bachelor's degree from Università degli Studi di Roma "Tor Vergata," where I built a solid foundation in computing, algorithms and software development. 
+I hold a Master's degree in Cybersecurity from Sapienza University of Rome (2026), with a <a href="/blog/2026/cqmsan-thesis/">thesis</a> on compiler-level detection of uninitialised-memory bugs during fuzzing, and a Bachelor's degree in Computer Science from Università degli Studi di Roma "Tor Vergata".
 
-Currently, I’m completing my Master's degree in Cybersecurity at Sapienza University of Rome, further honing my skills in protecting digital infrastructures and data.
-
-My academic journey has been complemented by hands-on projects uploaded to this portfolio.
+On this site you find my <a href="/repositories/">projects</a>, my <a href="/cv/">CV</a> and a <a href="/blog/">blog</a> where I write about fuzzing, vulnerabilities and other things I work on.

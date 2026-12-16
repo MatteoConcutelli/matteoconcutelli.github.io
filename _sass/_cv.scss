@@ -218,3 +218,52 @@ ul.timeline li::before {
      color: var(--global-text-color);
 }
 */
+
+// Skills: one group per row, keywords as wrapping chips
+div.skill-groups {
+  padding: 0 0.5rem;
+}
+
+div.skill-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+div.skill-group-title {
+  color: var(--global-theme-color);
+  flex: 0 0 14rem;
+  font-weight: 500;
+
+  i {
+    font-size: 0.8rem;
+    margin-right: 0.4rem;
+    width: 1.2rem;
+    text-align: center;
+  }
+}
+
+div.skill-chips {
+  display: flex;
+  flex: 1 1 20rem;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+span.skill-chip {
+  background-color: var(--global-code-bg-color);
+  border-radius: 0.125rem;
+  color: var(--global-text-color);
+  display: inline-block;
+  font-size: 0.85rem;
+  line-height: 1.2;
+  padding: 0.3em 0.6em;
+  white-space: nowrap;
+}

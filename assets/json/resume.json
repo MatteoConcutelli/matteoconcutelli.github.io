@@ -1,14 +1,31 @@
 {
   "basics": {
     "name": "Matteo Concutelli",
-    "label": "Cybersecurity student",
+    "label": "Security Engineer",
     "image": "",
     "email": "concutellimatteo at gmail dot com",
     "phone": "",
     "url": "https://matteoconcutelli.github.io/",
-    "summary": ""
+    "summary": "Security Engineer at Defence Tech (Rome), working on vulnerability assessment and penetration testing of web applications, infrastructures and Active Directory environments, with a research background in fuzzing and sanitizers. MSc in Cybersecurity, Sapienza University of Rome."
   },
-
+  "work": [
+    {
+      "name": "Defence Tech",
+      "position": "Security Engineer",
+      "url": "https://t-defence.it/",
+      "location": "Rome, Italy",
+      "startDate": "2025-07",
+      "endDate": "",
+      "summary": "Vulnerability assessment and penetration testing (VAPT) as part of the offensive security team.",
+      "highlights": [
+        "Penetration testing of web applications, following the OWASP Testing Guide and the OWASP Top 10.",
+        "Vulnerability assessment and penetration testing of internal and external infrastructures and of Active Directory environments, mapping findings to MITRE ATT&CK.",
+        "Fuzzing of software components to find memory-safety and logic bugs beyond what scanners report.",
+        "Technical reporting: reproducible findings with risk rating, evidence and remediation guidance, discussed with the customer in team.",
+        "Tools: Nessus, Nmap, Burp Suite, Metasploit, BloodHound, Kali Linux."
+      ]
+    }
+  ],
   "education": [
     {
       "institution": "University of Sapienza, Rome",
@@ -17,16 +34,16 @@
       "area": "Cybersecurity",
       "studyType": "Master",
       "startDate": "2023-10",
-      "endDate": "",
+      "endDate": "2026-10",
       "score": "",
       "courses": [
-        "Malware Analysis", 
-        "Cryptography", 
-        "Machine Learning", 
-        "Ethical Hacking", 
-        "Distributed Systems", 
-        "Network Infrastructures", 
-        "Practical Network Defense", 
+        "Malware Analysis",
+        "Cryptography",
+        "Machine Learning",
+        "Ethical Hacking",
+        "Distributed Systems",
+        "Network Infrastructures",
+        "Practical Network Defense",
         "Blockchain and Distributed Ledger Technologies",
         "Security Governance",
         "Data and Network Security",
@@ -68,7 +85,86 @@
       ]
     }
   ],
-
+  "publications": [
+    {
+      "name": "Compatibility and Efficiency Trade-offs in Detecting UUM Bugs: A Compiler-assisted Approach",
+      "publisher": "Master's thesis, Sapienza University of Rome (MSc in Cybersecurity). Advisor: Prof. Daniele Cono D'Elia; co-advisor: Dr. Matteo Marini",
+      "releaseDate": "2026-10",
+      "url": "https://matteoconcutelli.github.io/blog/2026/cqmsan-thesis/",
+      "summary": "CQMSan: a compiler-level opportunistic detector of uses of uninitialised memory for fuzzing (LLVM 19 + AFL++), evaluated against MemorySanitizer on eight real-world targets."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Offensive security",
+      "icon": "fa-solid fa-user-secret",
+      "keywords": [
+        "Web application penetration testing (OWASP)",
+        "Infrastructure VAPT (internal / external)",
+        "Active Directory security",
+        "MITRE ATT&CK",
+        "Technical reporting"
+      ]
+    },
+    {
+      "name": "Fuzzing & program analysis",
+      "icon": "fa-solid fa-bug",
+      "keywords": [
+        "AFL++",
+        "LLVM / Clang instrumentation passes",
+        "Sanitizers (MSan, ASan)",
+        "Valgrind",
+        "Reverse engineering (Ghidra, IDA Pro)"
+      ]
+    },
+    {
+      "name": "Tools",
+      "icon": "fa-solid fa-screwdriver-wrench",
+      "keywords": [
+        "Nessus",
+        "Nmap",
+        "Burp Suite",
+        "Metasploit",
+        "BloodHound",
+        "Wireshark",
+        "Kali Linux"
+      ]
+    },
+    {
+      "name": "Networks & systems",
+      "icon": "fa-solid fa-network-wired",
+      "keywords": [
+        "Linux",
+        "Firewalls (OPNsense, iptables)",
+        "VPN (OpenVPN, IPsec)",
+        "OSPF, NAT, PKI",
+        "Docker, Kathará"
+      ]
+    },
+    {
+      "name": "Programming",
+      "icon": "fa-solid fa-code",
+      "keywords": [
+        "C / C++",
+        "Python",
+        "Bash",
+        "Java",
+        "SQL"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Italian",
+      "fluency": "Native speaker",
+      "icon": "fa-solid fa-language"
+    },
+    {
+      "language": "English",
+      "fluency": "B2 (upper intermediate)",
+      "icon": "fa-solid fa-language"
+    }
+  ],
   "volunteer": [
     {
       "organization": "Board of European Students of Technology (BEST)",
@@ -85,5 +181,4 @@
       ]
     }
   ]
-
 }

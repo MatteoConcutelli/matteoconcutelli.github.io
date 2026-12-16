@@ -614,6 +614,43 @@ footer.sticky-bottom {
         color: var(--global-theme-color);
       }
     }
+
+    .card-link {
+      color: var(--global-theme-color);
+      margin-left: 1rem;
+    }
+  }
+}
+
+// Mermaid diagrams: never clip, scale to the column
+pre.mermaid {
+  background-color: transparent;
+  overflow: visible;
+  text-align: center;
+
+  svg {
+    height: auto;
+    max-width: 100%;
+  }
+}
+
+// Thesis post (distill layout)
+
+.thesis-links {
+  margin-bottom: 2rem;
+
+  a.btn {
+    border: 1px solid var(--global-text-color);
+    color: var(--global-text-color);
+    margin: 0 0.5rem 0.5rem 0;
+    padding: 0.3rem 1rem;
+    text-transform: none;
+
+    &:hover {
+      background-color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+      color: var(--global-hover-text-color);
+    }
   }
 }
 

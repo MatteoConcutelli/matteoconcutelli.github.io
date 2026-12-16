@@ -4,7 +4,7 @@ permalink: /repositories/
 title: repositories
 description: A selection of my projects on GitHub, mostly from my Cybersecurity master's courses.
 nav: true
-nav_order: 4
+nav_order: 3
 ---
 
 {% if site.data.repositories.github_users %}
@@ -42,6 +42,11 @@ nav_order: 4
           <a href="https://github.com/{{ repo.name }}" target="_blank" rel="noopener">
             <i class="fa-brands fa-github"></i> {{ repo.name }}
           </a>
+          {% for link in repo.links %}
+            <a class="card-link" href="{{ link.url | relative_url }}">
+              {% if link.icon %}<i class="{{ link.icon }}"></i>{% endif %} {{ link.label }}
+            </a>
+          {% endfor %}
         </div>
       </div>
     </div>
