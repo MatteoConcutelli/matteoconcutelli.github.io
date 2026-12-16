@@ -87,6 +87,13 @@
   ],
   "publications": [
     {
+      "name": "GHSA-h5xg-w9g6-4r2j: pre-authentication remote DoS of libfreerdp-server (FreeRDP 3.11.0–3.33.1)",
+      "publisher": "FreeRDP project, GitHub Security Advisory (reporter). CVSS 3.1 7.5, CWE-617. Fixed in 3.34.0.",
+      "releaseDate": "2026-12-07",
+      "url": "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-h5xg-w9g6-4r2j",
+      "summary": "Reachable assertion in ber_write_integer() triggered by client-chosen MCS Connect-Initial domain parameters; found by fuzzing the server-side harnesses with AFL++."
+    },
+    {
       "name": "Compatibility and Efficiency Trade-offs in Detecting UUM Bugs: A Compiler-assisted Approach",
       "publisher": "Master's thesis, Sapienza University of Rome (MSc in Cybersecurity). Advisor: Prof. Daniele Cono D'Elia; co-advisor: Dr. Matteo Marini",
       "releaseDate": "2026-10",

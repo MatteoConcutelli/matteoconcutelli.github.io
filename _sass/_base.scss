@@ -558,6 +558,22 @@ footer.sticky-bottom {
     background-color: var(--global-card-bg-color);
     border: 1px solid var(--global-divider-color);
     color: var(--global-text-color);
+    transition:
+      border-color 0.2s ease-in-out,
+      transform 0.2s ease-in-out,
+      background-color 0.2s ease-in-out,
+      box-shadow 0.2s ease-in-out;
+
+    // mdbootstrap's .hoverable shadow is black and vanishes on a dark background
+    &.hoverable:hover {
+      border-color: var(--global-theme-color);
+      transform: translateY(-2px);
+      transition:
+        border-color 0.2s ease-in-out,
+        transform 0.2s ease-in-out,
+        background-color 0.2s ease-in-out,
+        box-shadow 0.2s ease-in-out;
+    }
   }
 
   .card-title {
@@ -1526,4 +1542,19 @@ figure.cover {
   a.cover-link:hover {
     color: #23212d !important;
   }
+}
+
+html[data-theme="dark"] .repositories .card.hoverable:hover {
+  background-color: #2b3035;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+// breathing room after markdown tables in posts
+.post-content table {
+  margin-bottom: 4rem;
+}
+
+.post-content table + h2,
+.post-content table + h3 {
+  padding-top: 2rem;
 }
