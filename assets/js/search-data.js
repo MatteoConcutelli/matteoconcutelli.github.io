@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-compatibility-and-efficiency-trade-offs-in-detecting-uum-bugs-a-compiler-assisted-approach",
+        },{id: "post-freerdp-pre-authentication-remote-dos-of-libfreerdp-server-ghsa-h5xg-w9g6-4r2j",
+      
+        title: "FreeRDP: pre-authentication remote DoS of libfreerdp-server (GHSA-h5xg-w9g6-4r2j)",
+      
+      description: "One crafted MCS Connect-Initial PDU, sent before any authentication, aborts every server built on libfreerdp-server. Found by fuzzing, fixed in FreeRDP 3.34.0.",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/freerdp-mcs-dos/";
+        
+      },
+    },{id: "post-compatibility-and-efficiency-trade-offs-in-detecting-uum-bugs-a-compiler-assisted-approach",
       
         title: "Compatibility and Efficiency Trade-offs in Detecting UUM Bugs: A Compiler-assisted Approach",
       
@@ -59,6 +70,9 @@ ninja.data = [{
               window.location.href = "/news/announcement_1/";
             },},{id: "news-master-s-thesis-in-cybersecurity-completed-at-sapienza-compatibility-and-efficiency-trade-offs-in-detecting-uum-bugs-a-compiler-assisted-approach-read-the-extended-abstract-or-browse-the-code-of-cqmsan",
           title: 'Master’s thesis in Cybersecurity completed at Sapienza: Compatibility and Efficiency Trade-offs in Detecting...',
+          description: "",
+          section: "News",},{id: "news-freerdp-published-ghsa-h5xg-w9g6-4r2j-a-pre-authentication-remote-dos-of-libfreerdp-server-i-found-while-fuzzing-fixed-in-3-34-0-write-up",
+          title: 'FreeRDP published GHSA-h5xg-w9g6-4r2j, a pre-authentication remote DoS of libfreerdp-server I found while fuzzing....',
           description: "",
           section: "News",},{
         id: 'social-email',
